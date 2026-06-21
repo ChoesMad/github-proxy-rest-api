@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.githubproxy.GitHubControllerIntegrationTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-06-20T11:44:45.795Z" hostname="DESKTOP-L99G39R" time="3.126">
+  <properties/>
+  <testcase name="returnsNotFoundForUnknownUser()" classname="com.example.githubproxy.GitHubControllerIntegrationTest" time="0.904"/>
+  <testcase name="returnsNonForkRepositoriesWithBranches()" classname="com.example.githubproxy.GitHubControllerIntegrationTest" time="0.091"/>
+  <system-out><![CDATA[13:44:45.913 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.githubproxy.GitHubControllerIntegrationTest]: GitHubControllerIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+13:44:46.053 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.githubproxy.GithubproxyApplication for test class com.example.githubproxy.GitHubControllerIntegrationTest
+13:44:46.124 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.githubproxy.GitHubControllerIntegrationTest]: GitHubControllerIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+13:44:46.127 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.githubproxy.GithubproxyApplication for test class com.example.githubproxy.GitHubControllerIntegrationTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.0)
+
+2026-06-20T13:44:46.363+02:00  INFO 7436 --- [githubproxy] [    Test worker] org.wiremock.spring.internal.Store       : Resolving store from context: githubproxy
+2026-06-20T13:44:46.386+02:00  INFO 7436 --- [githubproxy] [    Test worker] c.w.s.i.WireMockServerCreator wiremock   : Looking for mocks in directory wiremock... 
+2026-06-20T13:44:46.386+02:00  INFO 7436 --- [githubproxy] [    Test worker] c.w.s.i.WireMockServerCreator wiremock   : Looking for mocks in directory stubs... 
+2026-06-20T13:44:46.386+02:00  INFO 7436 --- [githubproxy] [    Test worker] c.w.s.i.WireMockServerCreator wiremock   : Looking for mocks in directory mappings... 
+2026-06-20T13:44:46.386+02:00  INFO 7436 --- [githubproxy] [    Test worker] c.w.s.i.WireMockServerCreator wiremock   : Looking for mocks in directory src\test\resources\wiremock... 
+2026-06-20T13:44:46.386+02:00  INFO 7436 --- [githubproxy] [    Test worker] c.w.s.i.WireMockServerCreator wiremock   : Looking for mocks in directory src\test\resources\stubs... 
+2026-06-20T13:44:46.387+02:00  INFO 7436 --- [githubproxy] [    Test worker] c.w.s.i.WireMockServerCreator wiremock   : Looking for mocks in directory src\test\resources\mappings... 
+2026-06-20T13:44:46.387+02:00  INFO 7436 --- [githubproxy] [    Test worker] c.w.s.i.WireMockServerCreator wiremock   : Looking for mocks in directory src\integtest\resources\wiremock... 
+2026-06-20T13:44:46.387+02:00  INFO 7436 --- [githubproxy] [    Test worker] c.w.s.i.WireMockServerCreator wiremock   : Looking for mocks in directory src\integtest\resources\stubs... 
+2026-06-20T13:44:46.387+02:00  INFO 7436 --- [githubproxy] [    Test worker] c.w.s.i.WireMockServerCreator wiremock   : Looking for mocks in directory src\integtest\resources\mappings... 
+2026-06-20T13:44:46.389+02:00  INFO 7436 --- [githubproxy] [    Test worker] c.w.s.i.WireMockServerCreator wiremock   : No mocks found under directory
+2026-06-20T13:44:46.390+02:00  INFO 7436 --- [githubproxy] [    Test worker] c.w.s.i.WireMockServerCreator wiremock   : Configuring WireMockServer with name 'wiremock' on HTTP port: 0 and HTTPS port: -1
+2026-06-20T13:44:47.068+02:00  INFO 7436 --- [githubproxy] [    Test worker] WireMock.wiremock                        : Using HTTP server impl: Jetty12HttpServer
+2026-06-20T13:44:47.076+02:00  INFO 7436 --- [githubproxy] [    Test worker] org.eclipse.jetty.server.Server          : jetty-12.1.10; built: 2026-05-31T04:45:52.925Z; git: 986024525891c2c20ff08c58ba300dc3b9847586; jvm 25.0.2+10-LTS-69
+2026-06-20T13:44:47.090+02:00  INFO 7436 --- [githubproxy] [    Test worker] o.e.jetty.server.handler.ContextHandler  : Started oeje10s.ServletContextHandler@7b8ea1db{/__admin,/__admin,b=null,a=AVAILABLE,h=oeje10s.ServletHandler@a91119b{STARTED}}
+2026-06-20T13:44:47.092+02:00  WARN 7436 --- [githubproxy] [    Test worker] o.eclipse.jetty.util.DeprecationWarning  : Using @Deprecated Class org.eclipse.jetty.ee10.servlets.CrossOriginFilter
+2026-06-20T13:44:47.095+02:00  INFO 7436 --- [githubproxy] [    Test worker] o.e.j.e.servlet.ServletContextHandler    : Started oeje10s.ServletContextHandler@7b8ea1db{/__admin,/__admin,b=null,a=AVAILABLE,h=oeje10s.ServletHandler@a91119b{STARTED}}
+2026-06-20T13:44:47.096+02:00  INFO 7436 --- [githubproxy] [    Test worker] o.e.jetty.server.handler.ContextHandler  : Started oeje10s.ServletContextHandler@75bd28d{ROOT,/,b=null,a=AVAILABLE,h=oeje10s.ServletHandler@129c4d19{STARTED}}
+2026-06-20T13:44:47.100+02:00  INFO 7436 --- [githubproxy] [    Test worker] o.e.j.s.handler.ContextHandler.ROOT      : RequestHandlerClass from context returned com.github.tomakehurst.wiremock.http.StubRequestHandler. Normalized mapped under returned 'null'
+2026-06-20T13:44:47.100+02:00  INFO 7436 --- [githubproxy] [    Test worker] o.e.j.e.servlet.ServletContextHandler    : Started oeje10s.ServletContextHandler@75bd28d{ROOT,/,b=null,a=AVAILABLE,h=oeje10s.ServletHandler@129c4d19{STARTED}}
+2026-06-20T13:44:47.109+02:00  INFO 7436 --- [githubproxy] [    Test worker] o.e.jetty.server.AbstractConnector       : Started oejs.NetworkTrafficServerConnector@1888f02c{HTTP/1.1, (http/1.1, h2c)}{0.0.0.0:61117}
+2026-06-20T13:44:47.110+02:00  INFO 7436 --- [githubproxy] [    Test worker] org.eclipse.jetty.server.Server          : Started oejs.Server@1c84d80a{STARTING}[12.1.10,sto=1000] @33ms
+2026-06-20T13:44:47.110+02:00  INFO 7436 --- [githubproxy] [    Test worker] c.w.s.i.WireMockServerCreator wiremock   : Started WireMockServer with name 'wiremock':http://localhost:61117
+2026-06-20T13:44:47.110+02:00  INFO 7436 --- [githubproxy] [    Test worker] org.wiremock.spring.internal.Store       : Resolving store from context: githubproxy
+2026-06-20T13:44:47.110+02:00  INFO 7436 --- [githubproxy] [    Test worker] c.w.s.i.WireMockServerCreator wiremock   : Adding property 'wiremock.server.baseUrl=http://localhost:61117' with HTTP base URL to Spring application context
+2026-06-20T13:44:47.114+02:00  INFO 7436 --- [githubproxy] [    Test worker] c.w.s.i.WireMockServerCreator wiremock   : Adding property 'wiremock.server.port=61117' with HTTP port to Spring application context
+2026-06-20T13:44:47.139+02:00  INFO 7436 --- [githubproxy] [    Test worker] c.e.g.GitHubControllerIntegrationTest    : Starting GitHubControllerIntegrationTest using Java 25.0.2 with PID 7436 (started by Alan in E:\Programowanie\IntelliJIDEA\githubproxy\githubproxy)
+2026-06-20T13:44:47.139+02:00  INFO 7436 --- [githubproxy] [    Test worker] c.e.g.GitHubControllerIntegrationTest    : No active profile set, falling back to 1 default profile: "default"
+2026-06-20T13:44:47.895+02:00  INFO 7436 --- [githubproxy] [    Test worker] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-06-20T13:44:47.895+02:00  INFO 7436 --- [githubproxy] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-06-20T13:44:47.897+02:00  INFO 7436 --- [githubproxy] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-06-20T13:44:47.915+02:00  INFO 7436 --- [githubproxy] [    Test worker] c.e.g.GitHubControllerIntegrationTest    : Started GitHubControllerIntegrationTest in 1.738 seconds (process running for 2.936)
+2026-06-20T13:44:48.384+02:00  INFO 7436 --- [githubproxy] [    Test worker] org.wiremock.spring.internal.Store       : Resolving store from context: githubproxy
+2026-06-20T13:44:48.386+02:00  INFO 7436 --- [githubproxy] [    Test worker] org.wiremock.spring.internal.Store       : Resolving store from context: githubproxy
+2026-06-20T13:44:48.386+02:00  INFO 7436 --- [githubproxy] [    Test worker] o.w.s.i.WireMockSpringJunitExtension     : Configuring WireMock for default instance, 'wiremock' on '61117'.
+2026-06-20T13:44:48.560+02:00  INFO 7436 --- [githubproxy] [qtp725931728-50] o.e.j.s.handler.ContextHandler.___admin  : RequestHandlerClass from context returned com.github.tomakehurst.wiremock.http.AdminRequestHandler. Normalized mapped under returned 'null'
+2026-06-20T13:44:48.574+02:00  INFO 7436 --- [githubproxy] [qtp725931728-50] WireMock.wiremock                        : Admin request received:
+127.0.0.1 - POST /mappings
+
+Content-Type: [application/json]
+Host: [localhost:61117]
+Content-Length: [351]
+Connection: [keep-alive]
+User-Agent: [Apache-HttpClient/5.6.1 (Java/25.0.2)]
+{
+  "id" : "dfd01c29-702f-4a48-aefd-dd1e09895b67",
+  "request" : {
+    "url" : "/api/UnknownUser/repos",
+    "method" : "GET"
+  },
+  "response" : {
+    "status" : 404,
+    "body" : "{\"message\": \"Not Found\"}\n",
+    "headers" : {
+      "Content-Type" : "application/json"
+    }
+  },
+  "uuid" : "dfd01c29-702f-4a48-aefd-dd1e09895b67"
+}
+
+2026-06-20T13:44:48.721+02:00  INFO 7436 --- [githubproxy] [qtp725931728-44] WireMock.wiremock                        : Request received:
+127.0.0.1 - GET /users/UnknownUser/repos
+
+Accept-Encoding: [gzip, deflate, x-gzip]
+Host: [localhost:61117]
+Connection: [keep-alive]
+User-Agent: [Apache-HttpClient/5.6.1 (Java/25.0.2)]
+
+
+
+Matched response definition:
+(no response definition configured)
+
+Response:
+HTTP/1.1 404
+(no headers)
+
+2026-06-20T13:44:48.726+02:00 ERROR 7436 --- [githubproxy] [qtp725931728-44] WireMock.wiremock                        : 
+                                               Request was not matched
+                                               =======================
+
+-----------------------------------------------------------------------------------------------------------------------
+| Closest stub                                             | Request                                                  |
+-----------------------------------------------------------------------------------------------------------------------
+                                                           |
+GET                                                        | GET
+/api/UnknownUser/repos                                     | /users/UnknownUser/repos                            <<<<< URL does not match
+                                                           |
+                                                           |
+-----------------------------------------------------------------------------------------------------------------------
+
+2026-06-20T13:44:48.735+02:00  WARN 7436 --- [githubproxy] [qtp725931728-44] o.e.jetty.ee10.servlet.ResourceServlet   : Deprecated resourceBase used instead of baseResource
+2026-06-20T13:44:48.736+02:00  WARN 7436 --- [githubproxy] [qtp725931728-44] o.e.jetty.ee10.servlet.ResourceServlet   : Unable to create baseResource from src\test\resources\__files
+
+java.lang.NullPointerException: Cannot invoke "org.eclipse.jetty.util.resource.Resource.resolve(String)" because "baseResource" is null
+	at org.eclipse.jetty.ee10.servlet.ResourceServlet.init(ResourceServlet.java:235) ~[jetty-ee10-servlet-12.1.6.jar:12.1.6]
+	at org.eclipse.jetty.ee10.servlet.DefaultServlet.init(DefaultServlet.java:78) ~[jetty-ee10-servlet-12.1.6.jar:12.1.6]
+	at jakarta.servlet.GenericServlet.init(GenericServlet.java:178) ~[jakarta.servlet-api-6.1.0.jar:6.1.0]
+	at jakarta.servlet.http.HttpServlet.init(HttpServlet.java:114) ~[jakarta.servlet-api-6.1.0.jar:6.1.0]
+	at org.eclipse.jetty.ee10.servlet.ServletHolder.initServlet(ServletHolder.java:640) ~[jetty-ee10-servlet-12.1.6.jar:12.1.6]
+	at org.eclipse.jetty.ee10.servlet.ServletHolder.getServlet(ServletHolder.java:498) ~[jetty-ee10-servlet-12.1.6.jar:12.1.6]
+	at org.eclipse.jetty.ee10.servlet.ServletHolder.prepare(ServletHolder.java:733) ~[jetty-ee10-servlet-12.1.6.jar:12.1.6]
+	at org.eclipse.jetty.ee10.servlet.ServletHandler$MappedServlet.handle(ServletHandler.java:1552) ~[jetty-ee10-servlet-12.1.6.jar:12.1.6]
+	at org.eclipse.jetty.ee10.servlet.Dispatcher.forward(Dispatcher.java:135) ~[jetty-ee10-servlet-12.1.6.jar:12.1.6]
+	at com.github.tomakehurst.wiremock.servlet.WireMockHandlerDispatchingServlet.forwardToFilesContext(WireMockHandlerDispatchingServlet.java:346) ~[wiremock-3.13.2.jar:3.13.2]
+	at com.github.tomakehurst.wiremock.servlet.WireMockHandlerDispatchingServlet$ServletHttpResponder.respondTo(WireMockHandlerDispatchingServlet.java:237) ~[wiremock-3.13.2.jar:3.13.2]
+	at com.github.tomakehurst.wiremock.servlet.WireMockHandlerDispatchingServlet$ServletHttpResponder.respondSync(WireMockHandlerDispatchingServlet.java:198) ~[wiremock-3.13.2.jar:3.13.2]
+	at com.github.tomakehurst.wiremock.servlet.WireMockHandlerDispatchingServlet$ServletHttpResponder.respond(WireMockHandlerDispatchingServlet.java:192) ~[wiremock-3.13.2.jar:3.13.2]
+	at com.github.tomakehurst.wiremock.http.AbstractRequestHandler.handle(AbstractRequestHandler.java:102) ~[wiremock-3.13.2.jar:3.13.2]
+	at com.github.tomakehurst.wiremock.servlet.WireMockHandlerDispatchingServlet.service(WireMockHandlerDispatchingServlet.java:165) ~[wiremock-3.13.2.jar:3.13.2]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:723) ~[jakarta.servlet-api-6.1.0.jar:6.1.0]
+	at org.eclipse.jetty.ee10.servlet.ServletHolder.handle(ServletHolder.java:752) ~[jetty-ee10-servlet-12.1.6.jar:12.1.6]
+	at org.eclipse.jetty.ee10.servlet.ServletHandler$ChainEnd.doFilter(ServletHandler.java:1620) ~[jetty-ee10-servlet-12.1.6.jar:12.1.6]
+	at org.eclipse.jetty.ee10.servlet.ServletHandler$MappedServlet.handle(ServletHandler.java:1554) ~[jetty-ee10-servlet-12.1.6.jar:12.1.6]
+	at org.eclipse.jetty.ee10.servlet.ServletChannel.dispatch(ServletChannel.java:868) ~[jetty-ee10-servlet-12.1.6.jar:12.1.6]
+	at org.eclipse.jetty.ee10.servlet.ServletChannel.handle(ServletChannel.java:449) ~[jetty-ee10-servlet-12.1.6.jar:12.1.6]
+	at org.eclipse.jetty.ee10.servlet.ServletHandler.handle(ServletHandler.java:469) ~[jetty-ee10-servlet-12.1.6.jar:12.1.6]
+	at org.eclipse.jetty.server.handler.ContextHandler.handle(ContextHandler.java:1253) ~[jetty-server-12.1.10.jar:12.1.10]
+	at org.eclipse.jetty.server.handler.gzip.GzipHandler.handle(GzipHandler.java:621) ~[jetty-server-12.1.10.jar:12.1.10]
+	at org.eclipse.jetty.server.Handler$Sequence.handle(Handler.java:859) ~[jetty-server-12.1.10.jar:12.1.10]
+	at org.eclipse.jetty.server.Server.handle(Server.java:197) ~[jetty-server-12.1.10.jar:12.1.10]
+	at org.eclipse.jetty.server.internal.HttpChannelState$HandlerInvoker.run(HttpChannelState.java:804) ~[jetty-server-12.1.10.jar:12.1.10]
+	at org.eclipse.jetty.server.internal.HttpConnection.onFillable(HttpConnection.java:420) ~[jetty-server-12.1.10.jar:12.1.10]
+	at org.eclipse.jetty.server.internal.HttpConnection$FillableCallback.succeeded(HttpConnection.java:1790) ~[jetty-server-12.1.10.jar:12.1.10]
+	at org.eclipse.jetty.io.FillInterest.fillable(FillInterest.java:105) ~[jetty-io-12.1.10.jar:12.1.10]
+	at org.eclipse.jetty.io.SelectableChannelEndPoint$1.run(SelectableChannelEndPoint.java:54) ~[jetty-io-12.1.10.jar:12.1.10]
+	at org.eclipse.jetty.util.thread.strategy.AdaptiveExecutionStrategy.runTask(AdaptiveExecutionStrategy.java:492) ~[jetty-util-12.1.10.jar:12.1.10]
+	at org.eclipse.jetty.util.thread.strategy.AdaptiveExecutionStrategy.epcRunTask(AdaptiveExecutionStrategy.java:428) ~[jetty-util-12.1.10.jar:12.1.10]
+	at org.eclipse.jetty.util.thread.strategy.AdaptiveExecutionStrategy.consumeTask(AdaptiveExecutionStrategy.java:401) ~[jetty-util-12.1.10.jar:12.1.10]
+	at org.eclipse.jetty.util.thread.strategy.AdaptiveExecutionStrategy.tryProduce(AdaptiveExecutionStrategy.java:255) ~[jetty-util-12.1.10.jar:12.1.10]
+	at org.eclipse.jetty.util.thread.strategy.AdaptiveExecutionStrategy.produce(AdaptiveExecutionStrategy.java:196) ~[jetty-util-12.1.10.jar:12.1.10]
+	at org.eclipse.jetty.util.thread.QueuedThreadPool.runJob(QueuedThreadPool.java:1009) ~[jetty-util-12.1.10.jar:12.1.10]
+	at org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.doRunJob(QueuedThreadPool.java:1240) ~[jetty-util-12.1.10.jar:12.1.10]
+	at org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.run(QueuedThreadPool.java:1194) ~[jetty-util-12.1.10.jar:12.1.10]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+
+2026-06-20T13:44:48.832+02:00  INFO 7436 --- [githubproxy] [    Test worker] org.wiremock.spring.internal.Store       : Resolving store from context: githubproxy
+2026-06-20T13:44:48.833+02:00  INFO 7436 --- [githubproxy] [    Test worker] org.wiremock.spring.internal.Store       : Resolving store from context: githubproxy
+2026-06-20T13:44:48.833+02:00  INFO 7436 --- [githubproxy] [    Test worker] o.w.s.i.WireMockSpringJunitExtension     : Configuring WireMock for default instance, 'wiremock' on '61117'.
+2026-06-20T13:44:48.839+02:00  INFO 7436 --- [githubproxy] [qtp725931728-44] WireMock.wiremock                        : Admin request received:
+127.0.0.1 - POST /mappings
+
+Content-Type: [application/json]
+Host: [localhost:61117]
+Content-Length: [499]
+Connection: [keep-alive]
+User-Agent: [Apache-HttpClient/5.6.1 (Java/25.0.2)]
+{
+  "id" : "ff5da95b-48c6-4591-9cca-22dfc140f930",
+  "request" : {
+    "url" : "/users/ChoesMad/repos",
+    "method" : "GET"
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[\n  {\"name\": \"example-repo\", \"fork\": false, \"owner\": {\"login\": \"ChoesMad\"}},\n  {\"name\": \"forked-repo\", \"fork\": true, \"owner\": {\"login\": \"ChoesMad\"}}\n]\n",
+    "headers" : {
+      "Content-Type" : "application/json"
+    }
+  },
+  "uuid" : "ff5da95b-48c6-4591-9cca-22dfc140f930"
+}
+
+2026-06-20T13:44:48.843+02:00  INFO 7436 --- [githubproxy] [qtp725931728-46] WireMock.wiremock                        : Admin request received:
+127.0.0.1 - POST /mappings
+
+Content-Type: [application/json]
+Host: [localhost:61117]
+Content-Length: [464]
+Connection: [keep-alive]
+User-Agent: [Apache-HttpClient/5.6.1 (Java/25.0.2)]
+{
+  "id" : "369555c8-26cc-42b2-b558-7d14678791e2",
+  "request" : {
+    "url" : "/repos/ChoesMad/example-repo/branches",
+    "method" : "GET"
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[\n  {\"name\": \"main\", \"commit\": {\"sha\": \"abc123\"}},\n  {\"name\": \"develop\", \"commit\": {\"sha\": \"def456\"}}\n]\n",
+    "headers" : {
+      "Content-Type" : "application/json"
+    }
+  },
+  "uuid" : "369555c8-26cc-42b2-b558-7d14678791e2"
+}
+
+2026-06-20T13:44:48.850+02:00  INFO 7436 --- [githubproxy] [qtp725931728-44] WireMock.wiremock                        : Request received:
+127.0.0.1 - GET /users/ChoesMad/repos
+
+Accept-Encoding: [gzip, deflate, x-gzip]
+Host: [localhost:61117]
+Connection: [keep-alive]
+User-Agent: [Apache-HttpClient/5.6.1 (Java/25.0.2)]
+
+
+
+Matched response definition:
+{
+  "status" : 200,
+  "body" : "[\n  {\"name\": \"example-repo\", \"fork\": false, \"owner\": {\"login\": \"ChoesMad\"}},\n  {\"name\": \"forked-repo\", \"fork\": true, \"owner\": {\"login\": \"ChoesMad\"}}\n]\n",
+  "headers" : {
+    "Content-Type" : "application/json"
+  }
+}
+
+Response:
+HTTP/1.1 200
+Content-Type: [application/json]
+Matched-Stub-Id: [ff5da95b-48c6-4591-9cca-22dfc140f930]
+
+2026-06-20T13:44:48.893+02:00  INFO 7436 --- [githubproxy] [qtp725931728-49] WireMock.wiremock                        : Request received:
+127.0.0.1 - GET /repos/ChoesMad/example-repo/branches
+
+Accept-Encoding: [gzip, deflate, x-gzip]
+Host: [localhost:61117]
+Connection: [keep-alive]
+User-Agent: [Apache-HttpClient/5.6.1 (Java/25.0.2)]
+
+
+
+Matched response definition:
+{
+  "status" : 200,
+  "body" : "[\n  {\"name\": \"main\", \"commit\": {\"sha\": \"abc123\"}},\n  {\"name\": \"develop\", \"commit\": {\"sha\": \"def456\"}}\n]\n",
+  "headers" : {
+    "Content-Type" : "application/json"
+  }
+}
+
+Response:
+HTTP/1.1 200
+Content-Type: [application/json]
+Matched-Stub-Id: [369555c8-26cc-42b2-b558-7d14678791e2]
+
+]]></system-out>
+  <system-err><![CDATA[Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+WARNING: A Java agent has been loaded dynamically (C:\Users\Alan\.gradle\caches\modules-2\files-2.1\net.bytebuddy\byte-buddy-agent\1.18.10\9426d28828bdcdf42666bb7a68c468279ea78f59\byte-buddy-agent-1.18.10.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+]]></system-err>
+</testsuite>
