@@ -68,11 +68,11 @@ branches with each branch's name and last commit SHA.
 `200 OK`
 
 ```json
-\[
+[
   {
     "repositoryName": "example-repo",
     "ownerLogin": "ChoesMad",
-    "branches": \[
+    "branches": [
       {
         "name": "main",
         "lastCommitSha": "abc123"
